@@ -1,4 +1,4 @@
-#One More Cup
+# One More Cup
 
 A relaxed diner game: start tiny, learn each job, hire help, expand.
 
