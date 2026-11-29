@@ -9,7 +9,7 @@ A relaxed diner game: start tiny, learn each job, hire help, expand.
 ## Controls (placeholder)
 - Menu: N new game, C continue, ESC quit
 - Apartment: arrows/WASD move, ENTER go to work, Z sleep (saves)
-- Diner: arrows/WASD move, 1 coffee, 2 waffle, T talk, H go home
+- Diner: arrows/WASD move, 1 coffee, 2 waffle, 3 sandwich, H go home
 
 ## Design rules
 - Progress matters more than perfection.
