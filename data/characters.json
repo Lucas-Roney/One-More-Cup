@@ -1,0 +1,17 @@
+{
+  "characters": [
+    {
+      "id": "example_regular",
+      "name": "Example Regular",
+      "appearance": ["jeans", "back_hat"],
+      "dialogue": {
+        "good": ["Good example.", "Better good example."],
+        "mid": ["Mid example.", "Midder mid example."],
+        "bad": ["Bad example.", "Worse bad example."]},
+      "possible_orders": [["sandwich", "food"], ["coffee", "drink"]],
+      "likes": ["cheese", "milk"],
+      "dislikes": ["onions"],
+      "times": [6, 7]
+    }
+  ]
+}

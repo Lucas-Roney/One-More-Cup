@@ -1,0 +1,6 @@
+{
+  "equipment": [
+    {"id": "soda_machine", "name": "Soda Machine", "cost": 150, "install_minutes": 120},
+    {"id": "grill", "name": "Grill", "cost": 300, "install_minutes": 240}
+  ]
+}

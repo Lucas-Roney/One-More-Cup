@@ -1,0 +1,10 @@
+{
+  "start": "greet",
+  "nodes": {
+    "greet": {
+      "speaker": "Example Regular",
+      "text": "Placeholder line. Write me something good.",
+      "choices": []
+    }
+  }
+}

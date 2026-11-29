@@ -1,0 +1,9 @@
+{
+  "items": [
+    {"id": "coffee", "name": "Coffee", "type": "drink", "price": 3, "prep_seconds": 6, "game_minutes": 10, "requires": "used_coffee_machine"},
+    {"id": "waffle", "name": "Waffle", "type": "food", "price": 5, "prep_seconds": 9, "game_minutes": 15, "requires": "waffle_maker"},
+    {"id": "sandwich", "name": "Sandwich", "type": "food", "price": 6, "prep_seconds": 5, "game_minutes": 15, "requires": "counter"},
+    {"id": "lemonade", "name": "Lemonade", "type": "drink", "price": 2, "prep_seconds": 3, "game_minutes": 5, "requires": "counter"},
+    {"id": "water", "name": "Water", "type": "drink", "price": 0, "prep_seconds": 1, "game_minutes": 2, "requires": "counter"}
+  ]
+}
